@@ -1,3 +1,6 @@
 ea4bc82a6ad023ab7ee23ee620429895
-::res://::1787816608
+::res://::1787817930
+Basic Charakter Spritesheet.png::CompressedTexture2D::8926969810476192784::1787817930::1787817931::1::::<><><>0<>0<>e830bb93c6a807aa633dbd92ad9d61c0<>res://.godot/imported/Basic Charakter Spritesheet.png-289b599e45dd4bf8c61569147a39a374.ctex::
 icon.svg::CompressedTexture2D::4152911203555336400::1787816599::1787816609::1::::<><><>0<>0<>0b6694ae3ae9a812eef40cd9a2111101<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+main.tscn::PackedScene::4569046529388897144::1787817596::0::1::::<><><>0<>0<><>::uid://by8fmxqy245yk::::res://player.gd<>uid://b0fx3t62ocx8c::::res://icon.svg
+player.gd::GDScript::4139403645262172490::1787817267::0::1::::<>CharacterBody2D<><>0<>0<><>::
